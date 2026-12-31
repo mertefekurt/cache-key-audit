@@ -1,5 +1,7 @@
 # cache-key-audit
 
+This project is now part of [recordlint](https://github.com/mertefekurt/recordlint) as `recordlint check cache-key-audit`. This repository is archived.
+
 Find tenant and user isolation risks in cache key designs.
 
 It is a small command-line checker with no dependencies. Give it a file of short, plain-language records and it reports the ones that match a known problem.
